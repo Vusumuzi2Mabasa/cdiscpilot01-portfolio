@@ -1,0 +1,16 @@
+"TRT01A","METRIC","PRODUCTION","INDEPENDENT","MATCH"
+"Placebo","DENOM",86,86,TRUE
+"Xanomeline High Dose","DENOM",72,72,TRUE
+"Xanomeline Low Dose","DENOM",96,96,TRUE
+"Placebo","N_TEAE",65,65,TRUE
+"Xanomeline High Dose","N_TEAE",68,68,TRUE
+"Xanomeline Low Dose","N_TEAE",84,84,TRUE
+"Placebo","N_SER",0,0,TRUE
+"Xanomeline High Dose","N_SER",1,1,TRUE
+"Xanomeline Low Dose","N_SER",2,2,TRUE
+"Placebo","PCT_TEAE",75.5813953488372,75.5813953488372,TRUE
+"Xanomeline High Dose","PCT_TEAE",94.4444444444444,94.4444444444444,TRUE
+"Xanomeline Low Dose","PCT_TEAE",87.5,87.5,TRUE
+"Placebo","PCT_SER",0,0,TRUE
+"Xanomeline High Dose","PCT_SER",1.38888888888889,1.38888888888889,TRUE
+"Xanomeline Low Dose","PCT_SER",2.08333333333333,2.08333333333333,TRUE

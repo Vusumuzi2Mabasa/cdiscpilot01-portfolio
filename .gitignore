@@ -16,6 +16,9 @@
 !/outputs/demographics.csv
 !/outputs/efficacy.png
 !/outputs/qc_counts.csv
+!/outputs/qc_dataset_checks.csv
+!/outputs/qc_safety_comparison.csv
+!/outputs/qc_reference_reconciliation.csv
 !/outputs/week24_efficacy.csv
 
 *.xpt

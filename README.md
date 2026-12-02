@@ -11,9 +11,10 @@ Install R and run these commands from a local clone of this repository. The port
 ```sh
 Rscript --vanilla -e 'install.packages(c("admiral", "pharmaversesdtm", "pharmaverseadam", "dplyr", "haven", "ggplot2"), repos = "https://cloud.r-project.org")'
 Rscript --vanilla run_pipeline.R
+Rscript --vanilla qc_independent.R
 ```
 
-In RStudio, you can install the same packages with `install.packages()` and run `source("run_pipeline.R")` from the project directory. The script supports a project-local `.r-library` if you have one. On the first run it downloads the supplied ADADAS efficacy dataset from a pinned R Consortium commit. Package versions are recorded locally in `outputs/r_session.txt`.
+In RStudio, you can install the same packages with `install.packages()` and source `run_pipeline.R` followed by `qc_independent.R` from the project directory. The script supports a project-local `.r-library` if you have one. On the first run it downloads the supplied ADADAS efficacy dataset from a pinned R Consortium commit. Package versions are recorded locally in `outputs/r_session.txt`.
 
 ## Results
 
@@ -33,6 +34,14 @@ In RStudio, you can install the same packages with `install.packages()` and run 
 - **Treatment-emergent adverse events (TEAEs):** Require a complete onset date from first exposure through 30 days after the final exposure date, inclusive. Leave missing or partial onset dates unclassified. Each participant counts at most once in each endpoint. Percentages use the full safety population of each arm.
 - **Efficacy:** Summarize observed ADAS-Cog total score changes using the selected analysis record per visit in the intent-to-treat population, by planned arm. Display descriptive within-arm means and t-based 95% confidence intervals. The Week 24 table and longitudinal figure use observations available at each visit.
 - **Reference checks:** Subject and event keys, safety population flags, and actual treatment assignments match the packaged Pharmaverse references. The portfolio rule leaves six events unclassified that the reference flags as treatment-emergent. The discrepancy listing is written locally.
+
+## Specifications and independent QC
+
+[ADSL specification](docs/adsl.md) · [ADAE specification](docs/adae.md) · [SDTM traceability](docs/traceability.md)
+
+A separate base R implementation reconstructed 306 ADSL and 1,191 ADAE records from SDTM and matched production on all specified fields and all 15 safety summary cells. The packaged reference flags six additional events where it imputed the onset day. The traceability guide documents the source and analysis rules behind those differences.
+
+[Dataset checks](outputs/qc_dataset_checks.csv) · [Safety comparison](outputs/qc_safety_comparison.csv) · [Reference reconciliation](outputs/qc_reference_reconciliation.csv)
 
 ## Data provenance
 
