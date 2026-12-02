@@ -1,0 +1,22 @@
+/.r-library/
+/.tmp/
+/inputs/
+/.Rhistory
+/.RData
+/.Ruserdata
+/.Renviron
+/.Rproj.user/
+/ae_summary.sas
+/compare_summaries.R
+/verify_sqlite.R
+
+# Only these aggregate results are eligible for version control.
+/outputs/*
+!/outputs/ae_summary_r.csv
+!/outputs/demographics.csv
+!/outputs/efficacy.png
+!/outputs/qc_counts.csv
+!/outputs/week24_efficacy.csv
+
+*.xpt
+*.sas7bdat
